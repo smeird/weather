@@ -91,11 +91,14 @@ foreach ($years as $year) {
     <?php if (count(array_unique($ranked)) < 2) { ?>
       <p class="p-4"><?= !$ranked ? 'No years qualify for ranking.' : (count($ranked) === 1 ? 'Only one year qualifies for ranking.' : 'All qualifying years are tied.') ?></p>
     <?php } else { ?>
-      <div class="annual-kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="year-extremes">
         <?php foreach (['Hottest'=>max($ranked), 'Coldest'=>min($ranked)] as $label => $value) { ?>
-          <div class="annual-kpi" style="--kpi-accent:<?= $label === 'Hottest' ? '#dc5b49' : '#3b82c4' ?>">
-            <span><?= $label ?> · <?= implode(', ', array_keys($ranked, $value, true)) ?></span>
-            <strong><?= number_format($value, 2) ?></strong><small>°C</small>
+          <div class="year-extreme" style="--accent:<?= $label === 'Hottest' ? '#dc5b49' : '#3b82c4' ?>">
+            <div>
+              <span><?= $label ?></span>
+              <b><?= implode(', ', array_keys($ranked, $value, true)) ?></b>
+            </div>
+            <strong><?= number_format($value, 2) ?> <small>°C</small></strong>
           </div>
         <?php } ?>
       </div>
