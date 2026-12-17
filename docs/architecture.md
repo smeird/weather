@@ -151,3 +151,4 @@ Labels stay within the plot and do not introduce extra data series or axes.
 ## Temperature yearbook
 
 The From year filters only the yearly comparison. PostgreSQL converts US readings to Celsius and groups by Europe/London date. Each observed day contributes one daily mean to monthly, annual and archive averages. A single reading counts as an observed day. Finished years need at least 90% of days in each month to rank. Ties use the displayed hundredth of a degree. Partial means cover observed days only.
+The monthly comparison uses one fixed colour per year from the chart palette, with extra hues for longer archives.

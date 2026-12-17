@@ -85,3 +85,4 @@ php -l index.php
   favicons and pinned-tab silhouette consistent, and version changed icon URLs.
 
 - The temperature yearbook weights local daily means equally. Rank finished years with at least 90% daily coverage in each month.
+- On the Temperature yearbook comparison chart, colour lines by year so the legend identifies each series across freezing.
