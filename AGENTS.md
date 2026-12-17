@@ -83,3 +83,5 @@ php -l index.php
   their editable master. Export opaque square PNGs without rounded outer
   corners; iOS applies its own mask. Keep the Apple touch icon, manifest icons,
   favicons and pinned-tab silhouette consistent, and version changed icon URLs.
+
+- The temperature yearbook weights local daily means equally. Rank finished years with at least 90% daily coverage in each month.
